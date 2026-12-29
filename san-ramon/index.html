@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>Traileyes — City of San Ramon, CA (12 Slides)</title>
+  <meta property="og:title" content="Traileyes — City of San Ramon, CA (12 Slides)" />
+  <meta property="og:description" content="Water. Land. Slopes. 12-slide Traileyes presentation tailored for City of San Ramon Parks &amp; Community Services — 34.07 mi verified City GIS trails, 45 city parks, live what3words 911 safety, local San Ramon sponsors, and Back Office CMS at $0 cost to the City." />
+  <style>
+    :root { --navy: #0b3b75; --bg: #0f172a; --card: #ffffff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: #f8fafc; -webkit-font-smoothing: antialiased; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11, 59, 117, 0.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.14); padding: 12px 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand { font-weight: 700; font-size: 16px; letter-spacing: 0.2px; }
+    .brand span { font-weight: 400; opacity: 0.85; font-size: 13px; margin-left: 6px; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-block; text-decoration: none; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; color: #0b3b75; background: #ffffff; }
+    .btn.secondary { background: rgba(255,255,255,0.16); color: #ffffff; border: 1px solid rgba(255,255,255,0.28); }
+    main { max-width: 1120px; margin: 0 auto; padding: 16px 12px 48px; display: flex; flex-direction: column; gap: 16px; }
+    figure { margin: 0; background: var(--card); border-radius: 10px; overflow: hidden; box-shadow: 0 10px 28px rgba(0,0,0,0.38); }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption { background: #1e293b; color: #cbd5e1; font-size: 12px; padding: 6px 12px; text-align: right; }
+    footer { text-align: center; color: #94a3b8; font-size: 12px; padding: 8px 16px 32px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Traileyes <span>City of San Ramon, CA · 12 Slides</span></div>
+    <div class="actions">
+      <a class="btn" href="./Traileyes-San-Ramon-v1.pdf?v=1" target="_blank" rel="noopener">Open PDF</a>
+      <a class="btn secondary" href="./Traileyes-San-Ramon-v1.pptx?v=1" download>Download PPTX</a>
+    </div>
+  </header>
+  <main id="deck"></main>
+  <footer>Traileyes · Smart Outdoor Inc. · traileyes.ai</footer>
+  <script>
+    const deck = document.getElementById("deck");
+    for (let i = 1; i <= 12; i++) {
+      const n = String(i).padStart(2, "0");
+      const fig = document.createElement("figure");
+      const img = document.createElement("img");
+      img.src = `./slides/slide-${n}.jpg?v=1`;
+      img.alt = `Traileyes City of San Ramon Deck Slide ${i} of 12`;
+      if (i > 2) img.loading = "lazy";
+      const cap = document.createElement("figcaption");
+      cap.textContent = `Slide ${i} / 12`;
+      fig.appendChild(img);
+      fig.appendChild(cap);
+      deck.appendChild(fig);
+    }
+  </script>
+</body>
+</html>
