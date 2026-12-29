@@ -43,7 +43,7 @@
   <footer>Traileyes · Smart Outdoor Inc. · ivan@smartoutdoorinc.com · traileyes.ai</footer>
   <script>
     const deck = document.getElementById("deck");
-    for (let i = 1; i <= 10; i++) {
+    for (let i = 1; i <= 11; i++) {
       const n = String(i).padStart(2, "0");
       const fig = document.createElement("figure");
       const img = document.createElement("img");
@@ -51,7 +51,7 @@
       img.alt = `Traileyes × Metro-North Deck Slide ${i} of 11`;
       if (i > 2) img.loading = "lazy";
       const cap = document.createElement("figcaption");
-      cap.textContent = `Slide ${i} / 10`;
+      cap.textContent = `Slide ${i} / 11`;
       fig.appendChild(img);
       fig.appendChild(cap);
       deck.appendChild(fig);
